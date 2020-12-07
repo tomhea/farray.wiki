@@ -1,7 +1,7 @@
 Overview of the project structure:
 
 ## `include`
-The [include](https://github.com/tomhea/Farray/tree/master/include) folder contains the header files.<br/>
+The [include](https://github.com/tomhea/farray/tree/master/include) folder contains the header files.<br/>
 They are completely independent and can be used by simply importing them.
 
 ### file farray1.hpp:
@@ -17,8 +17,8 @@ and an interior `namespace defines` for the interior functions.
 ++,--,+=,-=,*=,/=, (for proxy, and for the whole Array), and maintaining the sum of all vars. All ops are still O(1).
 
 ## `tests`
-The [tests](https://github.com/tomhea/Farray/tree/master/tests) folder contains stress tests for the different header files.
+The [tests](https://github.com/tomhea/farray/tree/master/tests) folder contains stress tests for the different header files.
 
 ## `timings`
-The [timings](https://github.com/tomhea/Farray/tree/master/timings) folder contains c++ programs for measuring times and time-improvements of the header-files over an original array.
+The [timings](https://github.com/tomhea/farray/tree/master/timings) folder contains c++ programs for measuring times and time-improvements of the header-files over an original array.
 
