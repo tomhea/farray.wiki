@@ -1,4 +1,4 @@
-[Farray Github Page](https://github.com/tomhea/Farray)
+[Farray Github Page](https://github.com/tomhea/farray)
 
 [Main](https://github.com/tomhea/farray/wiki)
 
