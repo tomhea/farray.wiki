@@ -1,4 +1,4 @@
-Before reading this part, make sure you read the [Short Description](https://github.com/tomhea/Farray/wiki/Short-Description) page.
+Before reading this part, make sure you read the [Short Description](https://github.com/tomhea/farray/wiki/Short-Description) page.
 
 ### The iterator
 You can also iterate exactly over the written indices (*O(written)* time).<br />
