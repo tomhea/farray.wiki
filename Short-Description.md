@@ -1,4 +1,4 @@
-Reading (at least the start of) this page is required before reading the [Advanced Features](https://github.com/tomhea/Farray/wiki/Advanced-Features) page.
+Reading (at least the start of) this page is required before reading the [Advanced Features](https://github.com/tomhea/farray/wiki/Advanced-Features) page.
 
 The algorithm uses the lower part of the array (addresses 0-\[almost n\]) as blocks of adjacent cells.<br />
 The last cells in the array, which can't form a block, are initialized and accessed normally.<br />
