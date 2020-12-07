@@ -9,4 +9,5 @@ and an interior `namespace defines` for the interior functions.
 * `class Farray` - The implementation of the log(n) bits (b and def outside), with all ([], =, iterator, ...).
 
 ### file nfarray.hpp:
-* `class NFarray : public Farray` - extends `Farray` with numerical features: ++,--,+=,-=,*=,/=, (for proxy, and for the whole Array),<br/> and maintaining the sum of all vars. All ops are still O(1).
+* `class NFarray : public Farray` - extends `Farray` with numerical features:<br/>
+++,--,+=,-=,*=,/=, (for proxy, and for the whole Array), and maintaining the sum of all vars. All ops are still O(1).
