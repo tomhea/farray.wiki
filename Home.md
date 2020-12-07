@@ -5,6 +5,8 @@ In this project, this method is O(1) time, and the array needs only 1 extra bit 
 
 This project is the implementation of the [In-Place Initializable Arrays](https://arxiv.org/abs/1709.08900) paper, written by Takashi Katoh & Keisuke Goto.
 
+The paper is based on the simpler [Initializing an array in constant time](https://eli.thegreenplace.net/2008/08/23/initializing-an-array-in-constant-time) - which uses 2n extra memory words.
+
 We chose C++ for its *templates* and easy *manipulation of memory*, <br />
 and header-only to make it simple for existing projects to include it.
 
