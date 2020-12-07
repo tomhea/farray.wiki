@@ -9,11 +9,11 @@ We chose C++ for its *templates* and easy *manipulation of memory*, <br />
 and header-only to make it simple for existing projects to include it.
 
 The wiki features:
-* [Short explanation of the papaer and implementation](temppp)
-* [Implementation skeleton and project overview](temppp)
-* [Algorithmic time and space statistics](temppp)
-* [Advanced Features](temppp)
+* [Short Despription of the paper and implementation](https://github.com/tomhea/Farray/wiki/Short-Description)
+* [Project Structure](https://github.com/tomhea/Farray/wiki/Project-Structure)
+* [Time and Space Analysis](https://github.com/tomhea/Farray/wiki/Time-and-Space-Analysis)
+* [Advanced Features](https://github.com/tomhea/Farray/wiki/Advanced-Features)
 
-The project is massively stress-tested, by the .cpp test files in the `tests` directory.
+The project is massively stress-tested, by the `.cpp` test files in the [tests](https://github.com/tomhea/Farray/tree/master/tests) folder.
 
 Enjoy!
