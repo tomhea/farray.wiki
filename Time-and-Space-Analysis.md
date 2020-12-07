@@ -1,6 +1,6 @@
 ### Timing results
 
-As seen in the `tests\times_*_output.txt` file (the output of the `tests\times_*.cpp` files) -<br />
+As seen in the `timings\times_*_output.txt` file (the output of the `timings\times_*.cpp` files) -<br />
 the Farray1, Farray and NFarray - are faster than a normal array, when calling `fill(v)` at least ~0.05% of the times.
 
 ### Space Analysis
