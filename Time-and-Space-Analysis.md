@@ -1,6 +1,6 @@
 ### Timings Results and Statistics
 
-As seen in the `times_*output.txt` file (the output of the `times_*.cpp` files) in [timings](https://github.com/tomhea/Farray/tree/master/timings) -<br />
+As seen in the `times_*output.txt` file (the output of the `times_*.cpp` files) in [timings](https://github.com/tomhea/farray/tree/master/timings) -<br />
 the Farray1, Farray and NFarray - are faster than a normal array, when calling `fill(v)` at least ~0.05% of the times.
 
 ### Space Analysis
