@@ -19,7 +19,7 @@ As you know - every operation in this project is O(1) time and consumes O(1) ext
 In this part we will show the number of read/write accesses in every operation:<br />
 *More information can be found in the code itself.<br />
 *If r(read) or w(write) not specified - it's zero.<br />
-*HB is the size of a Half Block.
+*HB is for the access of the size of a Half Block.
 
 ``` 
 // w <= 2HB+1
