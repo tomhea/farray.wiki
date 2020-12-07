@@ -10,9 +10,9 @@ and header-only to make it simple for existing projects to include it.
 
 The wiki features:
 * [Short Despription of the paper and implementation](https://github.com/tomhea/Farray/wiki/Short-Description)
+* [Advanced Features](https://github.com/tomhea/Farray/wiki/Advanced-Features)
 * [Project Structure](https://github.com/tomhea/Farray/wiki/Project-Structure)
 * [Time and Space Analysis](https://github.com/tomhea/Farray/wiki/Time-and-Space-Analysis)
-* [Advanced Features](https://github.com/tomhea/Farray/wiki/Advanced-Features)
 
 The project is massively stress-tested, by the `.cpp` test files in the [tests](https://github.com/tomhea/Farray/tree/master/tests) folder.
 
