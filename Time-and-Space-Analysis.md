@@ -21,7 +21,7 @@ In this part we will show the number of read/write accesses in every operation:<
 *If r(read) or w(write) not specified - it's zero.<br />
 *HB is for the access of the size of a Half Block.
 
-``` 
+```c
 // w <= 2HB+1
 fill(v);
 
