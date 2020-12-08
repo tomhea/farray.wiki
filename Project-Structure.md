@@ -2,7 +2,7 @@ Overview of the project structure:
 
 ## `include`
 The [include](https://github.com/tomhea/farray/tree/master/include) folder contains the header files.<br/>
-They are completely independent and can be used by simply importing them.
+They are completely independent and can be used by simply downloading and including them.
 
 ### file farray1.hpp:
 * `namespace Farray1Direct` - 1bit implementation of fill, read, write, writtenSize, begin/end, <br/>
