@@ -2,9 +2,9 @@ Before reading this part, make sure you read the [Short Description](https://git
 
 ### The iterator
 You can also iterate exactly over the written indices (*O(written)* time).<br />
-\*Note that the algorithm writes in blocks, so it will iterate over nearby indices too (but it's ok - the whole array is initialized).<br />
-\*The iterator returns a size_t index (can be downcasted to int easily, `for (int i : A)`).
-\*The iteration order is not in any particular order.
+\*Note that the algorithm writes in blocks, so it will iterate over nearby indices too (but it's ok - the whole array is initialized).<br>
+\*The iteration order is not in the indices order (otherwise it would be an O(n) sort).<br>
+\*The iterator returns a size_t index.
 
 ```
 // total number of written indices
@@ -110,7 +110,7 @@ struct Student {
 };
 Student studs[500];
 
-auto studs = Farray<Student>(500);
+Farray<Student> studs(500);
 studs = {{21, "noName", 1234, 99.3}};   // init all
 
 Farray1<void*> voidptrs(678, 0);
