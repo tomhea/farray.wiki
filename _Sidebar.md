@@ -1,6 +1,6 @@
 [Farray Github Page](https://github.com/tomhea/farray)
 
-[Medium article](https://tomhea.medium.com/initializing-an-array-in-o-1-and-the-farray-library-2ab4c0335e8b)
+[Medium article](https://link.medium.com/Q8YbkDJX2bb)
 
 [Main](https://github.com/tomhea/farray/wiki)
 
