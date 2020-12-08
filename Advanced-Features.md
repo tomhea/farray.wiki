@@ -6,7 +6,7 @@ You can also iterate exactly over the written indices (*O(written)* time).<br />
 \*The iteration order is not in the indices order (otherwise it would be an O(n) sort).<br>
 \*The iterator returns a size_t index.
 
-```
+```c
 // total number of written indices
 cout << "Iterating over " << A.writtenSize() << "indices:" << endl;
 
@@ -54,8 +54,9 @@ and the iterator and the fill operation are affected too.
 
 The Farray1 class can get a second template argument - which is the `ptr_size`.<br />
 It can be as small as you want, but it will work (for an n-bit unsigned ptr_size) with #blocks < 2<sup>n</sup> arrays.<br />
-For example, an uint16_t (16-bit) ptr_size can be used with a char (1-byte) array of up to 2<sup>16</sup> blocks, or 2<sup>16</sup>\*5 bytes.<br />
-```
+For example, an uint16_t (16-bit) ptr_size can be used with a char (1-byte) array of up to 2<sup>16</sup> blocks, or 2<sup>16</sup>\*5 bytes.
+
+```c
 Farray<char, uint16_t> A(200000);
 A = 'T';
 A[180010] = 'm';
@@ -73,7 +74,7 @@ You can use the fill, read, write functions directly, while specifying the Array
 A bit more complicated, but a (~100)bit(s) less memory 😉.
 
 All direct functions receive an allocated array, its length, and the extra bit (as a boolean flag).
-```
+```c
 using namespace Farray1Direct;
 
 // initialization
@@ -101,7 +102,7 @@ It will output the same as the Farray1 code.
 
 You can also use **structs**, **classes**, and **any datatype**, with both Farray1 and the direct functions:
 
-```
+```c
 struct Student {
     uint8_t age;
     string name;
