@@ -18,4 +18,6 @@ The wiki features:
 
 The project is massively stress-tested, by the `.cpp` test files in the [tests](https://github.com/tomhea/farray/tree/master/tests) folder.
 
+I wrote a [medium article](https://tomhea.medium.com/initializing-an-array-in-o-1-and-the-farray-library-2ab4c0335e8b) about this project and array initialization in general. ~9 minutes of reading.
+
 Enjoy!
