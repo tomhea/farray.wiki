@@ -28,3 +28,7 @@ and the block's data is saved in the second-half-block of both the said block an
 When reading, the default value is returned for an uninitialized block, or the cell's data<br />
  (found in the same block, or the one chained to it) for an initialized one.<br />
 When writing - we might increment b by one, in order to use an extra block (to chain it somehow).
+
+---
+
+More about the background and implementation details can be found in my [Medium article](https://tomhea.medium.com/initializing-an-array-in-o-1-and-the-farray-library-2ab4c0335e8b).
