@@ -1,1 +1,0 @@
-More on that can be found in the [Medium article](https://tomhea.medium.com/initializing-an-array-in-o-1-and-the-farray-library-2ab4c0335e8b)
