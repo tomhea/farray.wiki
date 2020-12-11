@@ -5,6 +5,10 @@ Our implementation uses only 1 extra bit of memory, which is a _state-of-the-art
 
 I wrote a [Medium article](https://link.medium.com/Q8YbkDJX2bb) about this project and array initialization in general. ~9 minutes of reading.
 
-The Wiki was moved to the [Project's Website](https://tomhea.github.io/farray/).
+---
+
+The Wiki was **moved** to the [Project's Website](https://tomhea.github.io/farray/).
+
+---
 
 Enjoy!
